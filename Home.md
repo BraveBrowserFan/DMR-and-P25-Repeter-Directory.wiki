@@ -2,7 +2,8 @@ Welcome to the DMR-and-P25-Repeter-Directory wiki
 
 Southern California Brandmeister Talkgroup's Trunked Radio System on Easy Scan program. 
 
-* Local
+* 1 Local
+* 2 Local/Cluster
 * 91 World Wide 
 * 93 North America
 * 319 USA Tac 319
@@ -17,6 +18,7 @@ Southern California Brandmeister Talkgroup's Trunked Radio System on Easy Scan p
 * 31075 BayNet
 * 31076 CDM
 * 31077 Papa Chat
+* 21078 Papa Bridge
 * 31079 Alart Radio
 * 31274 AARG
 * 31328 SNARES
