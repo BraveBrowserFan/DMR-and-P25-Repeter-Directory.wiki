@@ -18,7 +18,7 @@ Southern California Brandmeister Talkgroup's Trunked Radio System on Easy Scan p
 * 31075 BayNet
 * 31076 CDM
 * 31077 Papa Chat
-* 21078 Papa Bridge
+* 31078 Papa Bridge
 * 31079 Alart Radio
 * 31274 AARG
 * 31328 SNARES
