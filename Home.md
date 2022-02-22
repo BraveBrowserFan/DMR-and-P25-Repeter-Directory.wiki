@@ -7,6 +7,7 @@ Southern California Brandmeister Talkgroup's Trunked Radio System on Easy Scan p
 * 91 World Wide 
 * 93 North America
 * 319 USA Tac 319
+* 9990 Parrot
 * 3100 USA Bridge
 * 3106 California
 * 3129 Missouri
