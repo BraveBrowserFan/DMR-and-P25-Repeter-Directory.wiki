@@ -2,6 +2,8 @@ Welcome to the DMR-and-P25-Repeter-Directory wiki
 
 Southern California Brandmeister Talkgroup's Trunked Radio System on Easy Scan program. 
 
+  TG Alha Tags
+
 * 1 Local
 * 2 Local/Cluster
 * 91 World Wide 
