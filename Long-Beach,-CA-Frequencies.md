@@ -43,13 +43,10 @@
 
 935.22500  	WNIT941  	RM 	023 DPL 	LBUSD SECRT 	Security/Emergency Radio Net  	FM  	Security 
 935.22500  	WNIT941  	RM 	026 DPL 	LBUSD PD 	School District Police   	FM  	Law Dispatch 
-462.17500  	WPAM875  	RM 		LBUSD Poly 	Polytechnic High School  	FM  	Schools 
 463.43750  	WPAM875  	M 		LBUSD LK/ML 	Lakewood/RA Millikan High Schools  	FM  	Schools 
 154.54000  	WPJM450  	BM 		LBUSD Jor HS 	Jordan High School  	FM  	Schools 
 154.51500  	WPJM450  	BM 		LBUSD Jor HS 	Jordan High School  	FM  	Schools 
 464.43750  	WPAM875  	M 		LBUSD HS ops 	High School Ops (secondary)  	FM  	Schools 
-462.13750  	KB88725  	M 		LBUSD Mid Sc 	Middle School Ops  	FM  	Schools 
-467.13750  	KB88725  	M 		LBUSD Mid Sc 	Middle School Ops  	FM  	Schools 
 154.60000  	WPJM450  	M 		LBUSD Elem S 	Elementary School Ops  	FM  	Schools 
 151.95500  	WPJM450  	M 		LBUSD Elem S 	Elementary School Ops  	FM  	Schools 
 154.60000  	  	M 	CC 6
@@ -57,17 +54,12 @@
 463.40000  	KKH92  	RM 	146.2 PL 	LBUSD Bus 	Bus Operations  	FM  	Schools 
 463.40000  	KKH92  	RM 	162.2 PL 	LBUSD Secur 	Security  	FM  	Security 
 463.40000  	KKH92  	RM 	192.8 PL 	LBUSD Maint 	Maintenance  	FM  	Schools 
-463.83750  	WPAM875  	M 		LBUSD 	Campus Security   	FM  	Schools 
-464.40000  	WPAM875  	RM 		LBUSD WW 2 	Woodrow Wilson High School 2  	FM  	Schools 
 464.43750  	WPAM875  	M 		LBUSD 	Campus Security   	FM  	Schools 
-467.17500  	WPAM875  	M 		LBUSD 	Campus Security   	FM  	Schools 
-467.35000  	WPAM875  	M 		LBUSD 	Campus Security   	FM  	Schools 
 
 SB HWS
 
 24219 SB NWS ???
 24368 SB NWS ???
-59776 SB NWS ???
 
 
 
