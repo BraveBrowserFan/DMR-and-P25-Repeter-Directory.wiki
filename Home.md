@@ -25,6 +25,7 @@ Southern California Brandmeister Talkgroup's Trunked Radio System on Easy Scan p
 * 31079 Alart Radio
 * 31274 AARG
 * 31328 SNARES
+* 31771 PNWR 2
 * 31801 The Gather Spot
 * 312556 Calnet
 
