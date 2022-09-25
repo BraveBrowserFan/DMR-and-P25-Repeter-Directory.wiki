@@ -20,7 +20,7 @@ Dashboard | BrandMeister
 
 kiwisdr
 
-`http://kiwisdr.com/`
+`http://kiwisdr.com/public/ (``http://kiwisdr.com/`)
 
 On-line remotely controlled radio receivers - GlobalTuners
 
