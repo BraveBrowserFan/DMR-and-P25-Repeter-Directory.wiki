@@ -18,9 +18,17 @@ Dashboard | BrandMeister
 
 `https://brandmeister.network`
 
+kiwisdr
+
+`http://kiwisdr.com/`
+
 On-line remotely controlled radio receivers - GlobalTuners
 
 `https://www.globaltuners.com`
+
+openwebrx
+
+`https://www.openwebrx.de/`
 
 pistar - Talkgroup Lookup
 
@@ -41,5 +49,4 @@ Receiver list
 websdr
 
 `http://websdr.org/`
-
 
