@@ -1,6 +1,6 @@
 Southern California P25 Talkgroup's Trunked Radio System.
 
-Talkgrouo 
+Talkgroup
 
 31077 Papa Chat 
 
