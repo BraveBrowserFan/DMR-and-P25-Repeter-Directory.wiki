@@ -53,3 +53,7 @@ websdr
 World of Receivers and Transmitters
 
 `https://rx-tx.info/`
+
+List of SDR Receivers
+
+`https://rx-tx.info/table-sdr-points`
