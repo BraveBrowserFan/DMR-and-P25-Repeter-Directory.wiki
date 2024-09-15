@@ -34,10 +34,6 @@ pistar - Talkgroup Lookup
 
 `https://www.pistar.uk/dmr_bm_talkgroups.php`
 
-mygmrs
-
-`https://network.mygmrs.com/map`
-
 Pacific Northwest DMR - Homepage 
 
 `http://www.trbo.org/pnw/talkgroups.html`
