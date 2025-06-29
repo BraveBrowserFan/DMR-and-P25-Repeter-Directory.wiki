@@ -12,7 +12,13 @@ BrandMeister - Last Hard
 
 BrandMeister - Listen 
 
-`https://hose.brandmeister.network/#/`
+`https://hose.brandmeister.network/#/'
+
+CB Radio 
+
+[CB RADIO LIVE CH 28 Wile E Coyote Station Southern Oregon](https://www.youtube.com/watch?v=SbjYFqOsUvs&list=PL-PlxMvp1gJR9fgr1TeK0MiE0YyHrF29P&index=2)
+
+[CB RADIO LIVE CH 30 Wile E Coyote Station Southern Oregon](https://www.youtube.com/watch?v=KbkpvuTe3jc&list=PL-PlxMvp1gJR9fgr1TeK0MiE0YyHrF29P&index=2)
 
 Dashboard | BrandMeister
 
