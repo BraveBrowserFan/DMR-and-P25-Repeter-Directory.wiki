@@ -12,7 +12,7 @@ BrandMeister - Last Hard
 
 BrandMeister - Listen 
 
-`https://hose.brandmeister.network/#/'
+`https://hose.brandmeister.network/#/`
 
 CB Radio 
 
