@@ -24,6 +24,10 @@ CB RADIO LIVE CH 30 Wile E Coyote Station Southern Oregon
 
 `https://www.youtube.com/watch?v=KbkpvuTe3jc&list=PL-PlxMvp1gJR9fgr1TeK0MiE0YyHrF29P&index=2`
 
+Live CB Radio Videogates Skip & DX 0600
+
+`https://www.youtube.com/watch?v=sMGfSPpHARw`
+
 Dashboard | BrandMeister
 
 `https://brandmeister.network`
