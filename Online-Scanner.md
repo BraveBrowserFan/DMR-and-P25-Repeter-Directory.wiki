@@ -14,6 +14,10 @@ BrandMeister - Listen
 
 `https://hose.brandmeister.network/#/`
 
+[W6KFS]
+
+`http://kfs.wsprdaemon.org:8901`
+
 CB Radio 
 
 CB RADIO LIVE CH 28 Wile E Coyote Station Southern Oregon 
