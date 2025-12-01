@@ -52,6 +52,7 @@ Southern California Brandmeister Talkgroup's Trunked Radio System on Easy Scan p
 
 * 449.000000
 * 449.037500
+* 449.200000
 * 449.360000
 * 449.380000
 * 449.740000
